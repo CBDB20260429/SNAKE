@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="game-shell" aria-label="Snake game">
+      <div class="status-row">
+        <div>
+          <p class="eyebrow">Classic arcade</p>
+          <h1>Snake</h1>
+        </div>
+        <div class="scoreboard" aria-live="polite">
+          <span class="score-label">Score</span>
+          <span id="score" class="score-value">0</span>
+        </div>
+      </div>
+
+      <canvas
+        id="game"
+        width="420"
+        height="420"
+        aria-label="Snake board"
+        role="img"
+      ></canvas>
+
+      <div class="controls">
+        <button id="toggleButton" type="button">Start game</button>
+        <button id="restartButton" type="button">Restart</button>
+      </div>
+
+      <p id="message" class="message">Press Start game, then use the arrow keys to play.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
